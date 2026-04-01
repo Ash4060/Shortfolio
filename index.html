@@ -16,7 +16,6 @@
 
 <body>
 
-<audio id="bg-music" src="/2.mp3" loop autoplay ></audio>
 
 <div class="hero">
 
@@ -26,7 +25,7 @@
 </div>
 
 <div class="video-container">
-<video autoplay loop playsinline preload="auto">
+<video autoplay muted loop playsinline preload="auto">
 <source src="video.mp4" type="video/mp4">
 </video>
 </div>
@@ -74,17 +73,6 @@
 </div> -->
 
 <script src="script.js"></script>
-
-<script>
-  const music = document.getElementById("bg-music");
-  music.volume = 0.4;
-
-  // Unmute as soon as possible
-  document.addEventListener("click", () => {
-    music.muted = false;
-  }, { once: true });
-</script>
-
 
 </body>
 </html>
