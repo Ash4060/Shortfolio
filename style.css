@@ -139,3 +139,7 @@ font-size:20px;
 display:block;
 transform:translateY(100%);
 }
+
+@media (max-width: 768px) {
+  /* styles for tablets and phones */
+}
