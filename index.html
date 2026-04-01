@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+
 <title>Shortfolio | Arshad</title>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -15,6 +16,8 @@
 
 <body>
 
+<audio id="bg-music" src="2.mp3" loop autoplay ></audio>
+
 <div class="hero">
 
 <div class="progress-bar">
@@ -23,7 +26,7 @@
 </div>
 
 <div class="video-container">
-<video autoplay loop muted playsinline preload="auto">
+<video autoplay loop playsinline preload="auto">
 <source src="video.mp4" type="video/mp4">
 </video>
 </div>
@@ -37,7 +40,7 @@
 <p>This</p>
 <p>is</p>
 <p>a</p>
-<p>Shortfolio</p>
+<p>Short Portfolio</p>
 <p>:)</p>
 </footer>
 
@@ -71,6 +74,17 @@
 </div> -->
 
 <script src="script.js"></script>
+
+<script>
+  const music = document.getElementById("bg-music");
+  music.volume = 0.4;
+
+  // Unmute as soon as possible
+  document.addEventListener("click", () => {
+    music.muted = false;
+  }, { once: true });
+</script>
+
 
 </body>
 </html>
